@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 5</title>
+  </head>
+  <body>
+    <h1>Form Đăng Ký Thành Viên</h1>
+    <form>
+      <table>
+        <tr>
+          <td><label for="fullName">Họ và tên:</label></td>
+          <td><input type="text" id="fullName" /></td>
+        </tr>
+        <tr>
+          <td><label>Ngày sinh:</label></td>
+          <td><input type="date" /></td>
+        </tr>
+        <tr>
+          <td><label for="giới tính">Giới tính:</label></td>
+          <td>
+            <input type="radio" id="Nam" name="giới tính" /><label>Nam</label
+            ><input type="radio" id="Nữ" name="giới tính" /><label>Nữ</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="number1">Số điện thoại:</label></td>
+          <td><input type="text" id="number1" /></td>
+        </tr>
+        <tr>
+          <td><label for="mail">Email:</label></td>
+          <td><input type="email" id="mail" /></td>
+        </tr>
+        <tr>
+          <td><label for="address">Địa chỉ:</label></td>
+          <td><textarea rows="3" cols="25" id="address"></textarea></td>
+        </tr>
+        <tr>
+          <td><label>Vai trò trong nhóm:</label></td>
+          <td>
+            <select>
+              <option value="Thành viên">Thành viên</option>
+              <option value="Trưởng nhóm">Trưởng nhóm</option>
+              <option value="Phó nhóm">Phó nhóm</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="sothich">Sở thích:</label></td>
+          <td><input type="text" id="sothich" /></td>
+        </tr>
+        <tr>
+          <td><label for="kynang">Kỹ năng:</label></td>
+          <td><textarea rows="3" cols="25" id="kynang"></textarea></td>
+        </tr>
+        <tr>
+          <td><label>Thời gian rảnh:</label></td>
+          <td>
+            <input type="checkbox" /><label>Sáng</label
+            ><input type="checkbox" /><label>Chiều</label
+            ><input type="checkbox" /><label>Tối</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="lydo">Lý do tham gia nhóm:</label></td>
+          <td><textarea rows="3" cols="25" id="lydo"></textarea></td>
+        </tr>
+        <tr>
+          <td><label>Màu yêu thích:</label></td>
+          <td><input type="color" /></td>
+        </tr>
+        <tr>
+          <td><label>Đăng ký nhận bản tin:</label></td>
+          <td><input type="checkbox" /><label>Có</label></td>
+        </tr>
+        <tr>
+          <td><label for="thong bao">Thống báo nhận qua email:</label></td>
+          <td>
+            <input type="radio" id="Email" name="thong bao" /><label
+              >Email</label
+            ><input type="radio" id="SMS" name="thong bao" /><label>SMS</label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="submit" value="Đăng ký thành viên" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

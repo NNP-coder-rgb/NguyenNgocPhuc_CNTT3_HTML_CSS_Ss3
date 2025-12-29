@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Form Đăng Ký Hội Viên</h1>
+    <form>
+      <table>
+        <tr>
+          <td><label for="fullName">Họ và tên:</label></td>
+          <td><input type="text" id="fullName" /></td>
+        </tr>
+        <tr>
+          <td><label>Ngày sinh:</label></td>
+          <td><input type="date" /></td>
+        </tr>
+        <tr>
+          <td><label for="giới tính">Giới tính:</label></td>
+          <td>
+            <input type="radio" id="Nam" name="giới tính" /><label>Nam</label
+            ><input type="radio" id="Nữ" name="giới tính" /><label>Nữ</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="number1">Số điện thoại:</label></td>
+          <td><input type="text" id="number1" /></td>
+        </tr>
+        <tr>
+          <td><label for="mail">Email:</label></td>
+          <td><input type="email" id="mail" /></td>
+        </tr>
+        <tr>
+          <td><label for="NameCTY">Tên công ty</label></td>
+          <td><input type="email" id="NameCTY" /></td>
+        </tr>
+        <tr>
+          <td><label>Vai trò trong công ty:</label></td>
+          <td>
+            <select>
+              <option value="Giám đốc điều hành(CEO)">
+                Giám đốc điều hành(CEO)
+              </option>
+              <option value="Nhân viên">Nhân viên</option>
+              <option value="Giám đốc sale">Giám đốc sale</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label>Quy mô công ty:</label></td>
+          <td>
+            <select>
+              <option value="Doanh nghiệp nhỏ">Doanh nghiệp nhỏ</option>
+              <option value="Doanh nghiệp vừa">Doanh nghiệp vừa</option>
+              <option value="Doanh nghiệp lớn">Doanh nghiệp lớn</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="text">Ngành nghề công ty:</label></td>
+          <td><input type="text" id="text" /></td>
+        </tr>
+        <tr>
+          <td><label for="lydo">Lý do tham gia câu lạc bộ:</label></td>
+          <td><textarea rows="2" cols="25" id="lydo"></textarea></td>
+        </tr>
+        <tr>
+          <td><label for="kinhnghiem">Kinh nghiệm lãnh đạo:</label></td>
+          <td><textarea rows="2" cols="25" id="kinhnghiem"></textarea></td>
+        </tr>
+        <tr>
+          <td>
+            <label for="mụctieu">Mục tiêu khi tham gia câu lạc bộ:</label>
+          </td>
+          <td><textarea rows="2" cols="25" id="mụctieu"></textarea></td>
+        </tr>
+        <tr>
+          <td><label>Chương trình sự kiện mong muốn tham gia:</label></td>
+          <td>
+            <input type="checkbox" /><label>Networking</label
+            ><input type="checkbox" /><label>Workshops</label
+            ><input type="checkbox" /><label>Hội thảo</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label>Đăng ký nhận bản tin:</label></td>
+          <td><input type="checkbox" /><label>Có</label></td>
+        </tr>
+        <tr>
+          <td><input type="submit" value="Đăng ký hội viên" /></td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
